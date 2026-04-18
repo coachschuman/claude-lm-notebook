@@ -1,0 +1,25 @@
+{
+  "handle": "@your_handle",
+  "brand_name": "NotebookLM Digest",
+  "cover": {
+    "bg_color": "#0A0A0A",
+    "accent_color": "#F5C518",
+    "text_color": "#FFFFFF",
+    "footer_color": "#888888"
+  },
+  "slide": {
+    "width": 1080,
+    "height": 1350,
+    "page_bg": "#FFFFFF",
+    "page_margin": 60
+  },
+  "render": {
+    "pdf_dpi": 200,
+    "max_slides": 10
+  },
+  "caption": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_chars": 2000,
+    "hashtag_count": 8
+  }
+}
